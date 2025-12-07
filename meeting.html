@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Schedule Meeting — Kid Connect</title>
+  <link rel="stylesheet" href="meeting.css">
+</head>
+<body>
+  <header class="mc-header">
+    <div class="wrap">
+      <h1>Schedule a Meeting</h1>
+      <p>Browse profiles and propose a meeting using a Zoom / Tencent meeting code.</p>
+      <p><a href="main.htm">← Back to Home</a></p>
+    </div>
+  </header>
+
+  <main class="wrap mc-main">
+    <section class="profiles">
+      <h2>Profiles</h2>
+      <div id="profile-list" class="profile-list"></div>
+    </section>
+
+    <aside class="details">
+      <h2 id="detail-name">Select a profile</h2>
+      <div id="detail-bio" class="bio">Click a profile to view details and schedule.</div>
+      <div class="actions">
+        <button id="btn-schedule" disabled>Schedule Meeting</button>
+      </div>
+
+      <h3>My Scheduled Meetings</h3>
+      <div id="meetings-list" class="meetings-list"></div>
+    </aside>
+  </main>
+
+  <!-- Modal for scheduling -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-label="Schedule meeting">
+      <button id="modal-close" class="modal-close">✕</button>
+      <h3>Schedule with <span id="modal-with"></span></h3>
+      <form id="meeting-form">
+        <label>Platform
+          <select id="platform">
+            <option value="zoom">Zoom</option>
+            <option value="tencent">Tencent Meeting</option>
+          </select>
+        </label>
+        <label>Meeting Code
+          <input id="meeting-code" type="text" placeholder="Enter meeting ID or code" required />
+        </label>
+        <label>Date
+          <input id="meeting-date" type="date" required />
+        </label>
+        <label>Time
+          <input id="meeting-time" type="time" required />
+        </label>
+        <label>Note
+          <input id="meeting-note" type="text" placeholder="Optional message" />
+        </label>
+        <div class="modal-actions">
+          <button type="submit">Create Meeting</button>
+          <button type="button" id="modal-cancel">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="meeting.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+# Quick Database Setup Instructions
+
+Your Supabase credentials are now saved. Follow these steps to set up the database:
+
+## Step 1: Go to Supabase Dashboard
+- Visit: https://app.supabase.com
+- Sign in with your account
+- Select your project: **papjdqsfubwysfeqcskq**
+
+## Step 2: Create Tables from SQL
+- Click **SQL Editor** in the left sidebar
+- Click **New Query**
+- Copy the entire content from: `sql/schema.sql`
+- Paste into the SQL editor
+- Click **Run**
+
+This will create:
+- ✅ `profiles` table with sample data (Alice, Wei, Sam)
+- ✅ `meetings` table with relationships
+- ✅ Indexes for performance
+- ✅ RLS enabled for security
+
+## Step 3: Verify Tables
+- Go to **Table Editor** in the left sidebar
+- You should see:
+  - `profiles` (3 rows of sample data)
+  - `meetings` (empty, ready for use)
+
+## Step 4: Run Your API Server
+```bash
+cd c:\Users\KS\Downloads\WEBSITE
+npm install
+npm start
+```
+
+The server will run on `http://localhost:3000`
+
+## Step 5: Test the Meeting Page
+- Open `meeting.html` in your browser
+- You should see the 3 sample profiles
+- Try creating a meeting!
+
+---
+
+**Your Supabase Project Details:**
+- URL: `https://papjdqsfubwysfeqcskq.supabase.co`
+- API Key: Saved in `.env`
+- Status: ✅ Ready to use
+
+Need help? Check `SETUP.md` for troubleshooting.
